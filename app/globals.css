@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base { html {scroll-behavior:smooth;scroll-padding-top:90px} body {@apply bg-cream text-ink font-sans antialiased;} h1,h2,h3 {@apply font-serif font-medium;} h2 {@apply text-5xl md:text-6xl leading-none;} :focus-visible {@apply outline outline-2 outline-offset-4 outline-terra;} }
+@layer components {.section {@apply mx-auto max-w-7xl px-6 py-20 md:px-12 md:py-28;} .eyebrow {@apply text-xs uppercase tracking-[.25em] font-semibold text-[#91472b] mb-5;} .field {@apply w-full border border-ink/20 bg-white/70 px-4 py-3 rounded-sm text-sm;} .label {@apply block text-sm font-medium mb-2;} }
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

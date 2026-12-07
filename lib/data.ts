@@ -1,0 +1,11 @@
+export const styles=['Warm Minimal','Modern Arabic','Coastal Calm','Bold Contemporary'] as const;
+export const palettes=[['#EADBC8','#C1663F','#8C795E','#FAF6F0'],['#D8B68C','#794C36','#B68A46','#F3E7D3'],['#DBE6E4','#B4C6C0','#C9AF91','#FAF6F0'],['#B46342','#333B3A','#C6A969','#E1CFC0']];
+export const projects=[
+{name:'Palm Villa',area:'Palm Jumeirah',category:'Villa',style:0,scope:'Full villa interiors',duration:'24 weeks',description:'Soft arches, natural oak and linen create a quiet retreat by the sea.'},
+{name:'Dune Residence',area:'Dubai Hills',category:'Villa',style:1,scope:'Concept to installation',duration:'20 weeks',description:'A contemporary interpretation of regional craft, with sculptural forms and warm stone.'},
+{name:'Marina Loft',area:'Dubai Marina',category:'Apartment',style:2,scope:'Living and bedroom design',duration:'12 weeks',description:'A light, coastal palette with tailored furniture and layered textures.'},
+{name:'City Edit',area:'Downtown Dubai',category:'Apartment',style:3,scope:'Renovation and furnishing',duration:'16 weeks',description:'Expressive color and clean silhouettes give a compact home character.'},
+{name:'The Olive Room',area:'Al Wasl',category:'Commercial',style:0,scope:'Boutique hospitality concept',duration:'14 weeks',description:'A welcoming gathering space with muted greens and hand-finished surfaces.'},
+{name:'Courtyard Studio',area:'Al Quoz',category:'Commercial',style:1,scope:'Creative workspace design',duration:'10 weeks',description:'Rhythmic arches and earthy materials frame a calm creative environment.'}];
+export const questions=[{title:'Which room feels most like home?',choices:['Quiet and uncluttered','Rich in heritage','Light and breezy','Expressive and dramatic']},{title:'Which materials draw you in?',choices:['Oak and linen','Carved wood and brass','Light stone and rattan','Marble and dark metal']},{title:'What palette would you live with?',choices:['Earthy neutrals','Warm jewel tones','Soft coastal hues','Strong contrasts']},{title:'How should your space feel?',choices:['Grounded and restful','Layered and welcoming','Open and airy','Creative and striking']}];
+export const propertyTypes=['Villa','Apartment','Commercial']; export const budgets=['Under AED 50,000','AED 50,000–100,000','AED 100,000–250,000','AED 250,000–500,000','AED 500,000+','Not sure yet'];
